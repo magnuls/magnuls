@@ -48,7 +48,7 @@ ROWS = [
     ("SPSC queue round trip", "146.5 ns"),
     None,
     ("Contact",),
-    ("LinkedIn", "magnus-picataggio"),
+    ("LeetCode", "Uk7d0Cnmwg"),
     ("Codeforces", "magnuls"),
     None,
     ("GitHub",),
