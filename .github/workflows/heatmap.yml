@@ -1,11 +1,12 @@
 name: Update profile cards
 
 on:
-  schedule:
-    - cron: "17 6 * * *"   # daily
+  # Automatic runs are off: the README now uses assets/kiwi.webp and the stats card from profile.yml.
+  # schedule:
+  #   - cron: "17 6 * * *"   # daily
   workflow_dispatch:        # run manually from the Actions tab
-  push:
-    paths: [".github/workflows/heatmap.yml"]   # re-render when you edit this file
+  # push:
+  #   paths: [".github/workflows/heatmap.yml"]   # re-render when you edit this file
 
 permissions:
   contents: write

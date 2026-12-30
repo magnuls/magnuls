@@ -1,24 +1,9 @@
-<img src="assets/header.svg" width="150%" alt="Magnus Picataggio — contributions, most used languages, commit clock">
+## 嗨，我是 Mag
 
+I'm an Honors Maths and CS student @ NYU. I mainly write in c++ -> order books, lock-free structures, CUDA, and anything close to the hardware. I also enjoy comp programming and open source
 
+<p>
+<img src="assets/kiwi.webp" width="360" align="middle" alt="A kiwi bird with glasses and a backpack dancing in an office at night, with the New York skyline behind">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="460" align="middle" alt="Terminal-style card with setup, languages, benchmarks, contact and GitHub stats"></picture>
+</p>
 
-**[lob-latency-research](https://github.com/magnuls/fill-or-kill)** · pro-rata limit order book matching engine in C++
-<img src="assets/progress-fill-or-kill.svg" width="100%" alt="75% complete">
-
-**[lockfree-structures](https://github.com/magnuls/lockfree-structures)** · lock-free DS: SPSC ring buffer, Treiber stack, hazard pointers, MPMC queues
-<img src="assets/progress-lockfree-structures.svg" width="100%" alt="40% complete">
-
-**[Cache-Performance](https://github.com/magnuls/Cache-Performance)** · A latency profile for memory hierarchy on Apple Silicon
-<img src="assets/progress-cache-performance.svg" width="100%" alt="90% complete">
-
-**[Physics-Engine-Mag](https://github.com/magnuls/Physics-Engine-Mag)** · 3D physics engine in C++
-<img src="assets/progress-physics-engine.svg" width="100%" alt="100% complete">
-
-**[csv_cleaner_cli_tool](https://github.com/magnuls/csv_cleaner_cli_tool)** · CL csv cleaning tool
-<img src="assets/progress-csv-cleaner.svg" width="100%" alt="100% complete">
-
-**[web_cam_gui](https://github.com/magnuls/web_cam_gui)** · webcam GUI
-<img src="assets/progress-web-cam-gui.svg" width="100%" alt="100% complete">
-
-**[Nvim-Setup](https://github.com/magnuls/Nvim-Setup)** · my nvim config
-<img src="assets/progress-nvim-setup.svg" width="100%" alt="100% complete">
